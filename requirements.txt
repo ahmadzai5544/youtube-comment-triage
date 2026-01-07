@@ -1,0 +1,6 @@
+streamlit
+pandas
+python-dotenv
+supabase
+openai
+google-api-python-client
